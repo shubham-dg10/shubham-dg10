@@ -1,15 +1,15 @@
 <div align="center">
   # Shubham Singh 
-  **Founder & Lead Engineer @ DG10 Agency**
+  **Founder & Lead Engineer @ DG10 Labs**
   
   <a href="https://www.linkedin.com/in/shubhamdg10"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:shubham@dg10.agency"><img src="https://img.shields.io/badge/Contact-Email-10B981?style=for-the-badge&logo=mail.ru&logoColor=white" alt="Contact" /></a>
+  <a href="mailto:shubham@dg10labs.com"><img src="https://img.shields.io/badge/Contact-Email-10B981?style=for-the-badge&logo=mail.ru&logoColor=white" alt="Contact" /></a>
 
   ---
 </div>
 
 ## 🌐 About Me
-I am the Founder and Lead Engineer at **DG10 Agency**. My work focuses on the intersection of complex software architecture and absolute business scalability. 
+I am the Founder and Lead Engineer at **DG10 Labs**. My work focuses on the intersection of complex software architecture and absolute business scalability. 
 
 As a founder traversing from independent engineering to leading a high-end digital infrastructure firm, my directive is simple: architect systems that permanently solve massive operational bottlenecks for growing companies. 
 
@@ -31,5 +31,5 @@ I do not just write code or deploy basic applications; I engineer entire digital
 
 ---
 <div align="center">
-  <i>"Building the Unthinkable. Scaling the Impossible." - DG10 Agency</i>
+  <i>"Building the Unthinkable. Scaling the Impossible." - DG10 Labs</i>
 </div>
